@@ -1,0 +1,41 @@
+from_id,rel_type,to_id,properties_json
+borr_76e84d63,borrows_from,bank_6a64905e,"{""loan_id"": ""10/01/2009_RIVERLAND LASER LLC_First National Community Bank""}"
+borr_76e84d63,has_loan,loan_7711278d,{}
+bank_6a64905e,has_loan,loan_7711278d,{}
+borr_76e84d63,operates_in,ind_332812,{}
+borr_1701fee2,borrows_from,bank_bf5c8829,"{""loan_id"": ""10/01/2009_MARTINEZ AND MARTINEZ INC._Gain FCU""}"
+borr_1701fee2,has_loan,loan_440c42d1,{}
+bank_bf5c8829,has_loan,loan_440c42d1,{}
+borr_1701fee2,operates_in,ind_541213,{}
+borr_fc5835bd,borrows_from,bank_0ef0e4ad,"{""loan_id"": ""10/01/2009_Erez & Koby Genesis Investment_JPMorgan Chase Bank, National Association""}"
+borr_fc5835bd,has_loan,loan_9eaf9210,{}
+bank_0ef0e4ad,has_loan,loan_9eaf9210,{}
+borr_fc5835bd,operates_in,ind_722110,{}
+borr_f820b1f9,borrows_from,bank_e16a461a,"{""loan_id"": ""10/01/2009_Square Burger LLC_American Bank of Commerce""}"
+borr_f820b1f9,has_loan,loan_3b3c7875,{}
+bank_e16a461a,has_loan,loan_3b3c7875,{}
+borr_f820b1f9,operates_in,ind_722110,{}
+borr_9d37d37e,borrows_from,bank_75fa0bf5,"{""loan_id"": ""10/01/2009_HIT FITNESS LLC_Truist Bank""}"
+borr_9d37d37e,has_loan,loan_b518515b,{}
+bank_75fa0bf5,has_loan,loan_b518515b,{}
+borr_9d37d37e,operates_in,ind_812199,{}
+borr_e713faed,borrows_from,bank_5c4c91c5,"{""loan_id"": ""10/01/2009_Sara Hedgpeth-Harris_Zions Bank, A Division of""}"
+borr_e713faed,has_loan,loan_ad62e129,{}
+bank_5c4c91c5,has_loan,loan_ad62e129,{}
+borr_e713faed,operates_in,ind_541110,{}
+borr_de0d4972,borrows_from,bank_9db7a3ae,"{""loan_id"": ""10/01/2009_Hansen Concrete Inc._Lake Region Bank""}"
+borr_de0d4972,has_loan,loan_7d2fffc1,{}
+bank_9db7a3ae,has_loan,loan_7d2fffc1,{}
+borr_de0d4972,operates_in,ind_236220,{}
+borr_d3570c70,borrows_from,bank_87a3bde4,"{""loan_id"": ""10/01/2009_The Well Served LLC_Simmons Bank""}"
+borr_d3570c70,has_loan,loan_9eb24e36,{}
+bank_87a3bde4,has_loan,loan_9eb24e36,{}
+borr_d3570c70,operates_in,ind_722211,{}
+borr_1ae91959,borrows_from,bank_75fa0bf5,"{""loan_id"": ""10/01/2009_WOMANSHIP INC._Truist Bank""}"
+borr_1ae91959,has_loan,loan_8e81978e,{}
+bank_75fa0bf5,has_loan,loan_8e81978e,{}
+borr_1ae91959,operates_in,ind_713990,{}
+borr_0953a4d7,borrows_from,bank_cefa7a27,"{""loan_id"": ""10/01/2009_Dr. Kevin Burt DBA Parkway Vet_Live Oak Banking Company""}"
+borr_0953a4d7,has_loan,loan_449d3090,{}
+bank_cefa7a27,has_loan,loan_449d3090,{}
+borr_0953a4d7,operates_in,ind_541940,{}

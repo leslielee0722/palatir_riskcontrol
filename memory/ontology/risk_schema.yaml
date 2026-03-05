@@ -1,0 +1,86 @@
+types:
+  Borrower:
+    required: [name]
+    properties:
+      name: string
+      street: string?
+      city: string?
+      state: string?
+      zip: string?
+      business_type: enum(CORPORATION, INDIVIDUAL, PARTNERSHIP, LLC, OTHER)?
+      business_age: string?
+      
+  Bank:
+    required: [name]
+    properties:
+      name: string
+      fdic_number: string?
+      ncua_number: string?
+      city: string?
+      state: string?
+      
+  Loan:
+    required: [loan_id, gross_approval, status]
+    properties:
+      loan_id: string
+      gross_approval: number
+      sba_guaranteed: number?
+      approval_date: date?
+      term_months: number?
+      interest_rate: number?
+      status: enum(PIF, CHGOFF, CURRENT, OTHER)
+      charge_off_amount: number?
+      jobs_supported: number?
+      revolver_status: boolean?
+      
+  Industry:
+    required: [naics_code]
+    properties:
+      naics_code: string
+      description: string?
+      
+  Franchise:
+    required: [code]
+    properties:
+      code: string
+      name: string?
+      
+  RiskIndicator:
+    required: [indicator_type, value]
+    properties:
+      indicator_type: enum(default_rate, exposure, concentration)
+      value: number
+      period: string?
+
+relations:
+  borrows_from:
+    from_types: [Borrower]
+    to_types: [Bank]
+    cardinality: many_to_many
+    properties:
+      loan_id: string
+      
+  has_loan:
+    from_types: [Borrower, Bank]
+    to_types: [Loan]
+    cardinality: one_to_many
+    
+  operates_in:
+    from_types: [Borrower]
+    to_types: [Industry]
+    cardinality: many_to_one
+    
+  belongs_to_franchise:
+    from_types: [Borrower]
+    to_types: [Franchise]
+    cardinality: many_to_one
+    
+  located_in:
+    from_types: [Borrower, Bank]
+    to_types: [Location]
+    cardinality: many_to_one
+
+  has_risk_indicator:
+    from_types: [Borrower, Industry, Bank]
+    to_types: [RiskIndicator]
+    cardinality: one_to_many
