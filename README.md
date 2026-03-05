@@ -1,4 +1,4 @@
-# 风控知识图谱系统 (Risk Control Knowledge Graph)
+# 基于本体论的金融风控系统
 
 基于本体论（Ontology）构建的金融风控知识图谱系统，结合GraphRAG技术实现智能风险分析。
 
